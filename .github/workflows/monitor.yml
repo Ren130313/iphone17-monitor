@@ -2,7 +2,7 @@ name: iPhone 17 在庫モニター
 
 on:
   schedule:
-    - cron: '*/5 * * * *'
+    - cron: '*/* * * * *'
   workflow_dispatch:
 
 jobs:
